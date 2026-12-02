@@ -1,5 +1,7 @@
 # PolyMarket Favourite-Bias Backtest
 
+**How it was built:** Designed and directed by Aleksandrs Drozdovs, built with Claude Code. Tests decide when it is done.
+
 Does always betting the market favourite (>50% implied probability) on PolyMarket's resolved binary Yes/No markets beat the platform's costs? Backtested on **2,418** resolved markets ($100k+ volume, April 2023 – January 2025): favourites win **90.6%** of the time but the strategy still loses **0.98%** per dollar staked after fees (bootstrap 95% CI: **−2.46% to +0.49%**). The pre-registered gate (CI lower bound > 0% after fees, and the edge not concentrated in one category/time window) is **NOT PROVEN**. The mirror-image strategy (always betting the underdog on the same 2,418 markets) is far worse, losing **52.63%** per dollar staked (also **NOT PROVEN**, but nowhere near close): favourite **−0.98%** vs. random-side **−26.8%** vs. underdog **−52.63%**, meaning the bias PolyMarket shows up as "don't buy longshots," not "buy favourites for profit." Full methodology, exclusion accounting, and honest verdict in **[WRITEUP.md](WRITEUP.md)**.
 
 ![Bootstrap distribution of ROI for the always-bet-the-favourite strategy over 10,000 resamples. The 95% confidence interval runs from −2.46% to +0.49% and straddles the 0% break-even line, so the pre-registered gate fails.](charts/bootstrap_roi.png)
